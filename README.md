@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hola, soy Pablo 👋
 
-<!--
-**PRomeroCruz/PRomeroCruz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador web junior de **Linares (Jaén)**. Técnico Superior en **Desarrollo de Aplicaciones Web**.
+Me gusta construir aplicaciones completas, de la base de datos a la interfaz, cuidando la seguridad y los detalles.
 
-Here are some ideas to get you started:
+**Ahora mismo:** busco mi primer puesto como desarrollador web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🩺 Proyecto destacado: [Educa360](https://github.com/PRomeroCruz/educa360)
+
+Portal clínico desarrollado en mis prácticas: citas, historia clínica y mensajería para 6 perfiles de usuario,
+con permisos validados en el servidor, verificación en dos pasos, auditoría pensada para el RGPD
+y pruebas automáticas en cada cambio.
+
+#### 🛠️ Con qué trabajo
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-149eca?logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-ffca28?logo=firebase&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38bdf8?logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+#### 📫 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/pablo-romero-cruz-708b95419/) · parocruz18@gmail.com
