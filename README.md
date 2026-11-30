@@ -20,6 +20,8 @@
 
 <br clear="right">
 
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280px">
+
 ## 🩺 <b>Proyecto destacado: <a href="https://github.com/PRomeroCruz/educa360">Educa360</a></b>
 
 Portal clínico desarrollado en mis prácticas: citas, historia clínica y mensajería para **6 perfiles de usuario**, con permisos validados en el servidor, verificación en dos pasos, auditoría pensada para el RGPD y pruebas automáticas en cada cambio.
