@@ -18,14 +18,6 @@
 
 <br clear="right">
 
-## 🩺 <b>Proyecto destacado: <a href="https://github.com/PRomeroCruz/educa360">Educa360</a></b>
-
-Portal clínico desarrollado en mis prácticas: citas, historia clínica y mensajería para **6 perfiles de usuario**, con permisos validados en el servidor, verificación en dos pasos, auditoría pensada para el RGPD y pruebas automáticas en cada cambio.
-
-![Next.js](https://img.shields.io/badge/next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"><b> Tecnologías</b>
