@@ -3,7 +3,6 @@
 
 <a href="https://www.linkedin.com/in/pablo-romero-cruz-708b95419/">![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)</a>
 <a href="mailto:parocruz18@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)</a>
-<img alt="Open to work" src="https://img.shields.io/badge/Open%20to%20work-2EA44F?style=for-the-badge">
 
 </div>
 
