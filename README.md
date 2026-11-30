@@ -9,8 +9,6 @@
 
 ## 👨‍💻 **Sobre mí**
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280px">
-
 <br>
 
 <p>1️⃣ Desarrollador web junior | Técnico Superior en Desarrollo de Aplicaciones Web (DAW)</p>
@@ -19,8 +17,6 @@
 <p>4️⃣ 📍 Linares (Jaén) · Buscando mi primer empleo, presencial o en remoto</p>
 
 <br clear="right">
-
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280px">
 
 ## 🩺 <b>Proyecto destacado: <a href="https://github.com/PRomeroCruz/educa360">Educa360</a></b>
 
