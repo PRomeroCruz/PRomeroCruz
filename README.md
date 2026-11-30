@@ -3,8 +3,6 @@
 Desarrollador web junior de **Linares (Jaén)**. Técnico Superior en **Desarrollo de Aplicaciones Web**.
 Me gusta construir aplicaciones completas, de la base de datos a la interfaz, cuidando la seguridad y los detalles.
 
-**Ahora mismo:** busco mi primer puesto como desarrollador web.
-
 #### 🩺 Proyecto destacado: [Educa360](https://github.com/PRomeroCruz/educa360)
 
 Portal clínico desarrollado en mis prácticas: citas, historia clínica y mensajería para 6 perfiles de usuario,
